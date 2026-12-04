@@ -1,10 +1,10 @@
 // 앱 파일 저장: 화면 파일은 새 버전 먼저(3초 넘으면 저장본), AI 파일은 따로 오래 보관
-const CACHE = "insaengshot-v12";
+const CACHE = "insaengshot-v13";
 const AIC = "insaengshot-ai-0.10.14";
-const CORE = ["./", "index.html", "style.css?v=12", "app.js?v=12", "beauty.js?v=12", "manifest.webmanifest", "icons/icon.svg", "icons/icon-192.png", "icons/icon-512.png"];
+const CORE = ["./", "index.html", "style.css?v=13", "app.js?v=13", "beauty.js?v=13", "manifest.webmanifest", "icons/icon.svg", "icons/icon-192.png", "icons/icon-512.png"];
 const AI = ["vendor/vision_bundle.mjs", "vendor/vision_wasm_internal.js", "vendor/vision_wasm_internal.wasm",
   "vendor/vision_wasm_nosimd_internal.js", "vendor/vision_wasm_nosimd_internal.wasm",
-  "vendor/face_landmarker.task", "vendor/pose_landmarker_lite.task"];
+  "vendor/face_landmarker.task", "vendor/pose_landmarker_lite.task", "vendor/efficientdet_lite0.tflite"];
 
 self.addEventListener("install", (e) => {
   e.waitUntil(Promise.all([
